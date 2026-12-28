@@ -22,6 +22,8 @@ export const SITE = {
     "Prabhat Kumar",
     "Software Engineer",
     "MAQ Software",
+    "Tech Mahindra",
+    "AWS",
     "Full Stack Developer",
     ".NET",
     "Next.js",
@@ -59,7 +61,7 @@ export const USER = {
   pronouns: "he/him",
   availability: "Open to work",
   about: [
-    "I'm Prabhat Kumar, a software engineer building scalable applications, data-driven systems, and Agentic AI solutions. Experienced in .NET, Azure, Microsoft Fabric, and LLM-powered workflows, passionate about turning complex problems into practical, intelligent solutions.",
+    "I'm Prabhat Kumar, an AI Engineer at Tech Mahindra, previously at MAQ Software. I build scalable applications, data-driven systems, and agentic AI solutions, with experience in .NET, Azure, Microsoft Fabric, and LLM-powered workflows. I'm currently working on AWS cloud and AI solutions.",
   ],
   resumeUrl: "/resume.pdf",
 } as const;
@@ -73,9 +75,9 @@ export type Job = {
 
 export const JOBS: Job[] = [
   {
-    title: "Software Engineer",
-    company: "Ex-MAQ Software",
-    website: "https://maqsoftware.com",
+    title: "AI Engineer",
+    company: "Tech Mahindra",
+    website: "https://www.techmahindra.com/",
     anchor: "#experience",
   },
   {
@@ -289,6 +291,20 @@ export const TECH_STACK: TechItem[] = [
     icon: "",
   },
   {
+    key: "aws",
+    title: "AWS",
+    href: "https://aws.amazon.com/",
+    category: "Data & Cloud",
+    icon: "",
+  },
+  {
+    key: "bedrock",
+    title: "Amazon Bedrock",
+    href: "https://aws.amazon.com/bedrock/",
+    category: "AI",
+    icon: "",
+  },
+  {
     key: "maf",
     title: "Microsoft Agent Framework",
     href: "https://learn.microsoft.com/en-us/agent-framework/",
@@ -354,6 +370,26 @@ export type Experience = {
 };
 
 export const EXPERIENCES: Experience[] = [
+  {
+    id: "tech-mahindra",
+    company: "Tech Mahindra",
+    website: "https://www.techmahindra.com/",
+    location: "Noida, India",
+    locationType: "Remote",
+    current: true,
+    positions: [
+      {
+        title: "Associate Analyst – AI Engineering",
+        employmentType: "Full-time",
+        start: "12.2026",
+        description: [
+          "Designing AWS-based cloud architectures and developing ETL proof-of-concepts for data ingestion, processing, and transformation.",
+          "Prototyping agentic AI solutions using Amazon Bedrock to automate business workflows and explore LLM integration into enterprise applications.",
+        ],
+        skills: ["AWS", "Amazon Bedrock", "Python", "SQL", "ETL", "Agentic AI"],
+      },
+    ],
+  },
   {
     id: "maq-software",
     company: "MAQ Software",
@@ -458,6 +494,16 @@ export const PROJECTS: Project[] = [
     description:
       "Built an AI-powered interview platform with Gemini integration and a behavioral-analysis backend that processes video and audio signals to estimate interview confidence, nervousness, and stress indicators.",
     skills: ["Next.js", "Gemini API", "Python", "OpenCV", "Audio Processing"],
+    featured: true,
+  },
+  {
+    id: "geo-price",
+    title: "Geo-Price – Regional Pricing SDK",
+    date: "2026",
+    link: "https://github.com/Prabhat2912/geo-price",
+    description:
+      "Built and published an open-source, framework-independent TypeScript SDK for country-specific pricing and localized checkout. Published @geo-price/client and @geo-price/server on npm, supporting browser geolocation, fallback pricing, server-authoritative checkout, and country-based eligibility verification.",
+    skills: ["TypeScript", "Node.js", "npm", "SDK Development", "Geolocation"],
     featured: true,
   },
   {
