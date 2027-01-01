@@ -563,34 +563,29 @@ export const PROJECTS: Project[] = [
 
 export const SERVICES = [
   {
-    title: "Web Applications",
+    title: "AI Engineering",
     description:
-      "End-to-end web applications built with modern technologies and scalable architectures.",
-  },
-  {
-    title: "Frontend Development",
-    description:
-      "Responsive, intuitive user interfaces built with React, Next.js, TypeScript and Tailwind CSS.",
-  },
-  {
-    title: "Backend Development",
-    description:
-      "Secure APIs, business logic and backend systems using .NET, C#, Node.js and Express.",
-  },
-  {
-    title: "Azure Cloud Services",
-    description:
-      "Cloud-native solutions, API integrations, data workflows and deployments using Microsoft Azure.",
+      "LLM-powered applications, RAG, multi-agent workflows and evaluation.",
   },
   {
     title: "Data Engineering",
     description:
-      "Scalable data pipelines, ETL workflows and medallion architectures using Microsoft Fabric, Azure and SQL.",
+      "ETL pipelines, lakehouse architectures and data processing with PySpark, SQL and Fabric.",
   },
   {
-    title: "AI Engineer",
+    title: "Full-Stack Development",
     description:
-      "Building intelligent AI applications with LLMs, RAG pipelines, agentic workflows and multi-agent systems to automate complex tasks and turn data into actionable insights.",
+      "Web apps, APIs and databases with React, Next.js, .NET and Node.js.",
+  },
+  {
+    title: "Cloud Engineering",
+    description:
+      "Cloud integrations, data workflows and AI prototypes across Azure and AWS.",
+  },
+  {
+    title: "Developer Tools & Systems",
+    description:
+      "TypeScript SDKs, C++ database and matching engines.",
   },
 ] as const;
 
